@@ -1,0 +1,6 @@
+{
+  "appId": "com.crystalhit.game",
+  "appName": "Crystal Hit 3D",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}

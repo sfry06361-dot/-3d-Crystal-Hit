@@ -1,0 +1,16 @@
+{
+  "name": "crystal-hit-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Crystal Hit 3D mobile arcade game",
+  "scripts": {
+    "build": "echo 'Static web game ready for Capacitor'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
